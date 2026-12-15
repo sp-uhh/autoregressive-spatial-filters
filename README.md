@@ -22,7 +22,7 @@ For spatialization, we use gpuRIR [5], a GPU-accelerated implementation of the i
 
 ### References
 
-[1] J. Kienegger, T. Gerkmann, "Autoregressive Guidance of Deep Spatially Selective Filters using Bayesian Tracking for Efficient Extraction of Moving Speakers", *Preprint*, 2026. [arXiv](http://arxiv.org/abs/2603.23723)
+[1] J. Kienegger, T. Gerkmann, "Autoregressive Guidance of Deep Spatially Selective Filters using Bayesian Tracking for Efficient Extraction of Moving Speakers", *IEEE TASLP*, vol 34, 2026. [arXiv](http://arxiv.org/abs/2603.23723)
 
 [2] D. Helbing, P. Molnár, "Social force model for pedestrian dynamics", *Phys. Rev. E*, vol 51, 1995.
 
